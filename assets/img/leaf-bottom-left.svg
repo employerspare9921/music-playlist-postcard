@@ -1,0 +1,12 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+	<style>
+		.s0 { fill: #0e7c3e;stroke: #01072c;stroke-miterlimit:10;stroke-width: .3 } 
+		.s1 { fill: none;stroke: #01072c;stroke-miterlimit:10;stroke-width: .3 } 
+	</style>
+	<g id="Layer 1">
+	</g>
+	<g id="&lt;Group&gt;">
+		<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s0" d="m31.88 36.71c4.34 5.67 9.32 10.54 13.98 13.93 4.63 3.37 9.02 5.25 11.86 3.94 1.4-0.66 2.18-2.05 2.33-3.99 0.09-0.98 0.01-2.09-0.27-3.28-0.28-1.19-0.65-2.52-1.29-3.86-2.4-5.41-7.79-11.77-15.22-16.16-7.65-4.49-13.38-6.78-19.08-8.98-5.73-2.15-11.45-4.21-19.8-6.97 7.46 4.22 11.8 7.87 15.69 11.67 3.85 3.83 7.29 7.86 11.8 13.7z"/>
+		<path id="&lt;Path&gt;" fill-rule="evenodd" class="s1" d="m47.13 45.12c-8.33-10.29-17.07-20.92-29.82-27.2"/>
+	</g>
+</svg>

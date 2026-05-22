@@ -1,0 +1,226 @@
+@import url('./reset.css');
+
+:root {
+  --red: #f4313c;
+  --yellow: #ff9f01;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+.height-full {
+  height: 100%;
+}
+
+body {
+  padding: 5px 10px;
+  background-color: #f4313c;
+  border: 20px solid #ff9f01;
+  outline: 3px dashed #eb535a;
+  outline-offset: -12px;
+}
+
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+ul {
+ list-style: none;
+ margin: 0;
+ padding: 0;
+}
+
+ul li {
+  margin: 20px 10px;
+}
+
+ul li a {
+  width: 100%;
+  display: block;
+  background-color: #ff9f01;
+  text-decoration: none;
+  color: black;
+  font-size: 22px;
+  padding: 12px 0;
+  border-radius: 5px;
+}
+
+/*---------- TEXT CLASSES -------------*/
+/* text font */
+.text-font-yatra-400 {
+  font-family: "Yatra One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* text alignment */
+.text-align-left { text-align: left; }
+.text-align-right { text-align: right; }
+.text-align-center { text-align: center; }
+.text-align-justify { text-align: justify; }
+
+/* text size */
+.text-size-sm { font-size: 15px; }
+.text-size-md { font-size: 30px; }
+.text-size-xl { font-size: 45px; }
+
+/*---------- Home page -------------*/
+
+#home {
+  background-image:
+    url('../img/motif-top-left.svg'),
+    url('../img/leaf-top-left.svg'),
+    url('../img/flower.svg'),
+    url('../img/flower.svg'),
+    url('../img/leaf-top-right.svg'),
+    url('../img/motif-top-right.svg'),
+    url('../img/motif-bottom-left.svg'),
+    url('../img/leaf-bottom-left.svg'),
+    url('../img/flower.svg'),
+    url('../img/flower.svg'),
+    url('../img/leaf-bottom-right.svg'),
+    url('../img/motif-bottom-right.svg'); 
+  background-repeat: no-repeat;
+  background-position:
+    top 30px left 15px,
+    top 130px left 48px,
+    top 30px left 130px,
+    top 30px right 130px,
+    top 130px right 48px,
+    top 30px right 15px,
+    bottom 30px left 15px,
+    bottom 130px left 48px,
+    bottom 30px left 130px,
+    bottom 30px right 130px,
+    bottom 130px right 48px,
+    bottom 30px right 15px;
+  background-size: 130px, 50px, 60px, 60px, 50px, 130px, 130px, 50px, 60px, 60px, 50px, 130px;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('../img/background-rangoli.svg');
+  background-repeat: no-repeat;
+  background-size: 120%;
+  background-position: center;
+  opacity: 0.4;
+  z-index: -999;
+}
+
+/*--------- Generic styles --------*/
+
+.title {
+  font-family: "Yatra One", system-ui;
+  color: white;
+  text-shadow: 1px 1px black;
+  text-align: center;
+}
+
+main {
+  margin: 25px 0;
+}
+
+main .title {
+  margin-bottom: 10px;
+}
+
+/*---------- Letter page -------------*/
+
+#letter-page {
+  background-image: 
+    url("../img/flower.svg"),
+    url("../img/flower.svg");
+  background-repeat: no-repeat;
+  background-size: 60px;
+  background-position: 
+    top 20px left 20px,
+    top 20px right 20px;
+}
+
+#letter p {
+  font-size: 18.6px;
+  line-height: 1.7;
+  margin: 25px 25px;
+  color: #2B1B17;
+  font-family: "Yatra One", system-ui;
+}
+
+/*---------- Playlists pages -------------*/
+
+/* main playlist page background */
+#playlists {
+  background-image:
+    url('../img/lotus-top-left.svg'),
+    url('../img/flower.svg'),
+    url('../img/lotus-top-right.svg'),
+    url('../img/lotus-bottom-left.svg'),
+    url('../img/flower.svg'),
+    url('../img/lotus-bottom-right.svg'),
+    url('../img/flower.svg'),
+    url('../img/flower.svg'),
+    url('../img/flower.svg'),
+    url('../img/flower.svg');
+  background-repeat: no-repeat;
+  background-size: 130px, 60px, 130px, 130px, 60px, 130px, 60px, 60px, 60px, 60px;
+  background-position:
+    top 18px left 18px,
+    top 20px center,
+    top 18px right 18px,
+    bottom 18px left 18px,
+    bottom 20px center,
+    bottom 18px right 18px,
+    top 160px left 35px,
+    top 160px right 35px,
+    bottom 160px left 35px,
+    bottom 160px right 35px;
+}
+
+.playlist-subpage {
+   background-image: 
+    url("../img/flower.svg"),
+    url("../img/flower.svg");
+  background-repeat: no-repeat;
+  background-size: 40px;
+  background-position: 
+    top 20px left 20px,
+    top 20px right 20px;
+}
+
+.video {
+  width: 100%;
+  background-color: #991118;
+}
+
+ul.year-list,
+ol.movie-list,
+ul.song-list {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+ol.movie-list li.movie-list-item {
+  text-align: left;
+}
+
+ol.movie-list {
+  padding-left: 10px;
+  margin: 0;
+}
+
+.separator {
+  border-style: solid;
+  border-color: var(--yellow);
+  border-width: 0.5px;
+}
+
+.yiruma-page {
+  padding-bottom: 150px;
+}
